@@ -1,0 +1,8 @@
+# ExtraVote parameters
+
+Extravote package contains 2 plugins : Content ExtraVote plugin and Ajax Extravote plugin.
+
+**Content ExtraVote** plugin contains all parameters.
+
+![ExtraVote parameters](https://github.com/conseilgouz/pkg_extravote_j4/assets/19435246/c4934bc8-c198-4991-931c-1c8439648916)
+
