@@ -1,5 +1,3 @@
-# ExtraVote parameters
-
 Extravote package contains 2 plugins : Content ExtraVote plugin and Ajax Extravote plugin.
 
 **Content ExtraVote** plugin contains all parameters.
