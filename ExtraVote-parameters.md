@@ -4,3 +4,5 @@ Extravote package contains 2 plugins : Content ExtraVote plugin and Ajax Extravo
 
 ![ExtraVote parameters](https://github.com/conseilgouz/pkg_extravote_j4/assets/19435246/c4934bc8-c198-4991-931c-1c8439648916)
 
+While accessing to Content extraVote plugin, click on Toggle Inline Help button (top right in your Joomla! admin) to obtain each parameter explanation.
+
